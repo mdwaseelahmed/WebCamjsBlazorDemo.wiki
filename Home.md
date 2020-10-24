@@ -43,7 +43,7 @@ function take_snapshot() {
 7.	Inject IJSRuntime in the component
 @inject IJSRuntime JSRuntime
 8.	Call JavaScript Configuration to access webcam
-<button @onclick="Capture">Capture</button>
+`<button @onclick="Capture">Capture</button>
 
 <div class="col-md-2"></div>
 <div class="col-md-4">
@@ -91,6 +91,6 @@ function take_snapshot() {
         }
     }
 }
-
+`
 
 
